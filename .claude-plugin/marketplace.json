@@ -1,0 +1,7 @@
+{
+  "name": "neolink",
+  "owner": { "name": "neolink authors" },
+  "plugins": [
+    { "name": "neolink", "source": "./", "description": "Agentic asteroid linking with locked image tests" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "L60L-180": {
+  "arg_pericenter": 15.00864,
+  "eccentricity": 0.4389285,
+  "epoch": 2457020.5,
+  "inclination": 2.84543,
+  "lon_asc_node": 32.58377,
+  "pericenter_distance": 1.23136423,
+  "pericenter_time": 2456942.69322
+ },
+ "L60L-110": {
+  "arg_pericenter": 342.27942,
+  "eccentricity": 0.2917935,
+  "epoch": 2457964.5,
+  "inclination": 8.61189,
+  "lon_asc_node": 301.15924,
+  "pericenter_distance": 1.22236723,
+  "pericenter_time": 2457918.86324
+ },
+ "L60L-096": {
+  "arg_pericenter": 98.88761,
+  "eccentricity": 0.5892074,
+  "epoch": 2458323.5,
+  "inclination": 14.19281,
+  "lon_asc_node": 144.26344,
+  "pericenter_distance": 1.23073693,
+  "pericenter_time": 2458237.83895
+ },
+ "W60-003": {
+  "arg_pericenter": 216.42436,
+  "eccentricity": 0.4307832,
+  "epoch": 2459700.5,
+  "inclination": 10.09991,
+  "lon_asc_node": 43.15195,
+  "pericenter_distance": 1.21676509,
+  "pericenter_time": 2459758.96952
+ }
+}

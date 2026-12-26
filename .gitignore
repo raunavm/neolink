@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.claude/
+.DS_Store
+# runs and downloads stay on the computer they were made on
+/runs/
+/neolink-demo/
+*.fits
+*.fits.fz

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neolink"
+version = "0.1.0"
+description = "Agentic Super Intelligence (SI) system for identifying near-Earth asteroids in archival telescope data"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "numba>=0.60", "astropy>=6.1", "pyerfa>=2.0.1", "certifi"]
+keywords = ["asteroids", "near-earth objects", "orbit determination", "claude code", "agents"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-xdist>=3", "ruff>=0.6"]
+
+[project.scripts]
+neolink = "neolink.cli:entry"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/neolink"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B007", "E501"]  # loop names in numba code; line length is left to the formatter

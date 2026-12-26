@@ -1,0 +1,15 @@
+{
+  "name": "neolink",
+  "version": "0.1.0",
+  "description": "Agentic Super Intelligence (SI) system for identifying near-Earth asteroids in archival telescope data",
+  "license": "MIT",
+  "keywords": ["asteroids", "near-earth objects", "orbit determination"],
+  "skills": "./src/neolink/skills",
+  "agents": [
+    "./src/neolink/agents/neolink-dynamicist.md",
+    "./src/neolink/agents/neolink-engineer.md",
+    "./src/neolink/agents/neolink-identifier.md",
+    "./src/neolink/agents/neolink-imager.md",
+    "./src/neolink/agents/neolink-reviewer.md"
+  ]
+}
